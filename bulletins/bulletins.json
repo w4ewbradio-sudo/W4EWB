@@ -1,6 +1,25 @@
 {
  "bulletins": [
   {
+   "id": "arlp048-20261130",
+   "title": "ARRL Propagation Forecast Bulletin 48 (ARLP048)",
+   "from": "W1AW",
+   "via": "W1AW Newington CT · BPSK31",
+   "start": 1796080162,
+   "end": 1796080443,
+   "hz": 14096494,
+   "band": "20m",
+   "mode": "PSK31",
+   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
+   "chars": 730,
+   "text": "p\nZCZC AP48\nQST de W1AWe48 ARLP048\nFrom ARRL Headquarters\nNewington, CT  Nove08LP048 The ARRlaaaiviy is ed to be very low with a chae fanc\ner.com reposEarth is exiting  wind tsparked rrotrefss gnetic strms ai aurof when itis\nDecethSManetphere,adtrth's\nIonphere, November 26, 2026 by F. K. Janda,Ooth solar amagnetic activity have remained w levels in receo dappears that this situation will not change nays iy luctuations in ionospheric parameters appear to be rathe This is all the  virtually no coronal mass\neding toward Earth have n detect. Gemagnetic\nconditions hav boP  t). son to expect the situation to chang\nnificantly iting days, solar activity wi lfter which it wil condhf f the month.\nlatest video foAamitha Sko6SWW caT",
+   "sources": [
+    "20m:212:1796080162",
+    "20m:221:1796080240"
+   ],
+   "also": []
+  },
+  {
    "id": "arlp046-20261114",
    "title": "ARRL Propagation Forecast Bulletin 46 (ARLP046)",
    "from": "W1AW",
