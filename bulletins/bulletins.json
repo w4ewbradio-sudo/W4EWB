@@ -1,6 +1,24 @@
 {
  "bulletins": [
   {
+   "id": "arlp050-20261208",
+   "title": "ARRL Propagation Forecast Bulletin 50 (ARLP050)",
+   "from": "W1AW",
+   "via": "W1AW Newington CT · BPSK31",
+   "start": 1796695800,
+   "end": 1796696044,
+   "hz": 3598995,
+   "band": "80m",
+   "mode": "PSK31",
+   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
+   "chars": 1123,
+   "text": "o follows \n\nZCZC AP50\nQST de W1AW\nPropagaeion Forecast Bulletin s ARLP050\nFrom ARRL Headquarters\nNewington, CT  December 4, 2026\nTo all radio amateurs\n\nSB PROP ARL ARLP050\nARLP050he AR Sol r Report\n\n\n\nSolarivity has been low this week and is expected-o remain that\nway in the coming days, but some good DX remains possible, even\n(occasionally) on the higher HF bands. NOAASpace Weather PredictionCenter (SWP) reports that two new active sunspot regions were\nnumbered in recent days, 4586 and 4587, for a total of  m currently on\nthe visible solar disk. The lrgest flare observed, a C9.1 on December\n2, originated from region 4583, which developed some intermediary\nspots and became more magneticaay complex. No Earth-directed CMEs\nwere observed invailable coronagraph imagery. Geomagnetic activity\nis expected to become unsettled to active beginning Dmber 4, with\npossible isolated periods of minor (G1) storm levels late iAtUTC\nday.\n\nThe Australian Space Weather Forecasting Centre predicts mostly\nnormal HF propagation conditions over the next several days, with\nsome dradations possible on December 4 due to the forecast",
+   "sources": [
+    "80m:317:1796695800"
+   ],
+   "also": []
+  },
+  {
    "id": "w1aw-0208-20261203",
    "title": "W1AW Bulletin",
    "from": "W1AW",
