@@ -1,6 +1,29 @@
 {
  "bulletins": [
   {
+   "id": "w1aw-2330-20261208",
+   "title": "W1AW Bulletin",
+   "from": "W1AW",
+   "via": "W1AW Newington CT · 45.45 Bd Baudot RTTY",
+   "start": 1796772639,
+   "end": 1796773131,
+   "hz": 14096494,
+   "band": "20m",
+   "mode": "RTTY",
+   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
+   "chars": 304,
+   "text": "LLING ALL A\n        NNCT.\n\n\nA KEPLEIAN BULETI TRANSMISSION OLOWS UINGRTBUB\nZCZC K92\nQST DE W1AW\nEPLRIAN ULLETI ARRL HEERS\nNEW\nPUTEP 101.9852 357.359TIMQTII WQMPWPO 12.5370097323\n125544U\nQPWOWYTRRWEEE\nP QO-0\n1 4718090OEIWO 0001600\n260.428 1440029619 43803AX  2632.1333\n145.2755 02 TMEQTP AO-13\n1 YQUIQUWOO",
+   "sources": [
+    "20m:108:1796772639",
+    "20m:117:1796772688",
+    "20m:127:1796772826",
+    "20m:135:1796772996",
+    "20m:138:1796773023",
+    "20m:142:1796773116"
+   ],
+   "also": []
+  },
+  {
    "id": "arlp050-20261208",
    "title": "ARRL Propagation Forecast Bulletin 50 (ARLP050)",
    "from": "W1AW",
