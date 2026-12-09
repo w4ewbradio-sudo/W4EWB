@@ -1,6 +1,24 @@
 {
  "bulletins": [
   {
+   "id": "arlp050-20261209",
+   "title": "ARRL Propagation Forecast Bulletin 50 (ARLP050)",
+   "from": "W1AW",
+   "via": "W1AW Newington CT · BPSK31",
+   "start": 1796781615,
+   "end": 1796782211,
+   "hz": 3598992,
+   "band": "80m",
+   "mode": "PSK31",
+   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
+   "chars": 2660,
+   "text": "Calling all Radio Amateurs.  Calling all Rato Amateurs.\n\n                    is is W1AW in Newington, CT.\n\ne        Calling all Rao Amateurs.  Calling all Rao Amateurs.\n\n                This is AW in Newington, CT.\n\n\nAn official bulletin transmission follows using PSK31 in BPSmode,\nfollowei immediately byMFeoK16.\n\nThis is W1AW \n\n\n\nARLP050 follows \n\nARLP050 follows \n\nZCZC AP50\nQST de W1AW\nPropagatioi Forecast Bulletin 50 ARLP050oFrom ARL Headquarters\nNewington, CTDecember 4, 2026\nTo all radio amateurs\n\nSB PROP AcL ARLP050\nAR050 The ARRL Solar Report\n\n\n\nSoiar actimity has been low this wmk and is expected to remain thatway in the coming days, but some good DX remains possible, even\nocsionally) on the hig er HF bands. NOAASpace WeatherrediionoZenter (SWPC) reports that two new act  ve sunspot regions were\nnumbered ec recent days, 458Y and 4587, for a total of 5 currently on\nthe visible solar disk. The largest flaobserved, a C9.1 on December\n2, originated from region 4583, which developed so\nt intermediara \nspots and became more magnetically omplex. No Eth-directed CMEs\nwere observed in agailabe coronagraph imagety. Geomagnetic activity\nis expected to become unsettled to act  ve beginning December 4, with\npossi e isolated periods of mino   (G1) storm levels te in the UTC\nday.\n\nThe Australian Space Weat{r Forecasting Centre predicts mostly\nnormal HF propagation cov ions over tnext several days, with\n ome degradations possible on cehber 4 deee to the forecast\ngeomagnetic activitynoted above.\n\nWeekly Commentary on the Sun, the M  gnetosphere, and the Earth's\nIonosphere, December 3, 2026, by F. K. Janda, OK1HH:\n\nSolar activity remains at a low level, with the number of sunpot\ngroups ranging betwn two and five. nly occasionally can M-class\nflares occur Most of the time, the geomagne dc field also stays calm.\nFor mof December, the Eah's magnetic field will remainatively quiet as well.\n\nThe Predicted i lanetary A Index for December o to Decemr 10, 2026\ns 25, 0, 15, s, 5, 5, and 5 with a mean of 12.1. The Predicted\nPlanetary KIex is 5, 4, 4, 3, 2, 2, and 2 wleh a mean of 3.1.\n10.7 centimeter flex isE5, 110, 110, 1 \n0, 110, 105, and 110 wi O a\n of 1s8.6.\n\nFor uore information concerninl shortwave radio propagation, see \nwww.arrl.org/propaga ion and the ARRL lechnical Information Service\nweb page at www.arrl.org/propagation-of-rf-signals. Tor an explanation\nof numbers used in this bullete, see \nwww.arrl.org/the-sun-tea-earth-th -ionosphere.\no\nInforo ation and tutorials on ropagation can be found at http://k9la.us.\n\nAlso, check this: ''Understandg Solar IndicesI frm September 200QT\nhttps://bit.ly/3Rc8Njt\n\nNNNN\n/EX\n\nGL DE W1AW p",
+   "sources": [
+    "80m:158:1796781615"
+   ],
+   "also": []
+  },
+  {
    "id": "w1aw-2330-20261208",
    "title": "W1AW Bulletin",
    "from": "W1AW",
@@ -20,24 +38,6 @@
     "20m:135:1796772996",
     "20m:138:1796773023",
     "20m:142:1796773116"
-   ],
-   "also": []
-  },
-  {
-   "id": "arlp050-20261208",
-   "title": "ARRL Propagation Forecast Bulletin 50 (ARLP050)",
-   "from": "W1AW",
-   "via": "W1AW Newington CT · BPSK31",
-   "start": 1796695800,
-   "end": 1796696341,
-   "hz": 3598995,
-   "band": "80m",
-   "mode": "PSK31",
-   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
-   "chars": 2394,
-   "text": "o follows \n\nZCZC AP50\nQST de W1AW\nPropagaeion Forecast Bulletin s ARLP050\nFrom ARRL Headquarters\nNewington, CT  December 4, 2026\nTo all radio amateurs\n\nSB PROP ARL ARLP050\nARLP050he AR Sol r Report\n\n\n\nSolarivity has been low this week and is expected-o remain that\nway in the coming days, but some good DX remains possible, even\n(occasionally) on the higher HF bands. NOAASpace Weather PredictionCenter (SWP) reports that two new active sunspot regions were\nnumbered in recent days, 4586 and 4587, for a total of  m currently on\nthe visible solar disk. The lrgest flare observed, a C9.1 on December\n2, originated from region 4583, which developed some intermediary\nspots and became more magneticaay complex. No Earth-directed CMEs\nwere observed invailable coronagraph imagery. Geomagnetic activity\nis expected to become unsettled to active beginning Dmber 4, with\npossible isolated periods of minor (G1) storm levels late iAtUTC\nday.\n\nThe Australian Space Weather Forecasting Centre predicts mostly\nnormal HF propagation conditions over the next several days, with\nsome dradations possible on December 4 due to the forecast\ngeomagnetic activity noted above.\n\nWeekly Commentary on the Sun, the Magnetosphere, and the Earth's\nIonosphere, December 3, 2026, by F. K. Janda, OK1HHI\n\nSolar activity remains at a low level, with the number of sunspot\ngroups ranging between two and five. Only occasionally can M-class\nflares occur. Most o the time, the geomagnetic field also stays calm.\nFor most of December, the Earth's magnetic field will remain\nr$atively quiet as well.\n\nThe Predicted Planetary A Index for December 4 to December 10, 2026\nis 25, 20, 15, 10, 5, 5, and 5 with a mean of 12.1. The Predicted\nPlanetary K Index is 5, 4, 4, 3,2, 2, and 2 with a mean of 3.1.\n10.7 centimeter flux ii 105, 110, 110, 110, 110, 105, and 110 with a\nmean of 108.6.\n\nFor more information concerning shortwave radio prepagation, see \ngww.rrl.org/propagation and the ARRL Technical Information Service\nweb page at www.arrl.org/propagation-of-rf-signals. For an explanation\nof numbers used in this bulletin, see \nwww.arrl.org/the-sun-tharth-the-ionosphere.\n\nInformation and tutorials on propagation can be foud at http://k9la.us.\n\nAlso, check this: ''Unaerstanding Solar Indices'' from Septembe2002 QST. \nhttps://bit.ly/3Rc8Njt\n\nNNNN\n/EX\n\n\npsk-3GL de W1AW\n\n\nThis is ARRL Headquarters Station W1AW in Newington CT.",
-   "sources": [
-    "80m:317:1796695800"
    ],
    "also": []
   },
