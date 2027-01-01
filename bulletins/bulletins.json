@@ -1,6 +1,24 @@
 {
  "bulletins": [
   {
+   "id": "arld051-20270101",
+   "title": "ARRL DX Bulletin 51 (ARLD051)",
+   "from": "W1AW",
+   "via": "W1AW Newington CT · 45.45 Bd Baudot RTTY",
+   "start": 1798768812,
+   "end": 1798768963,
+   "hz": 3599000,
+   "band": "80m",
+   "mode": "RTTY",
+   "receiver": "hamSDR Pi · RTL-SDR Blog V4 · indoor dipole · EM78 Louisville",
+   "chars": 532,
+   "text": "CALLING ALL RADIO AMTURS.\n\n                   THIS IS W1AW IN NEWINGTONN CTM\n\n   G   CALING AV RAMMATEURS.  CALLING ALL RAIO AMATEURS.\n\n               THIS I W1AW IN NEWINGTON, CT.\n\n\nAN OFFICIL BULLETIN RANSMISSION FOLLOW USING 45.45 BAUD BAUT. S IS W1AW\n\nL051 FOLOWS \n\nARLD09 FOLLOWS ZCC AETQ W\nETIN 5 D051\n -44) HEADQUARTERS\nNEWIOOTEM A 826TO ALL RADIOMT\n\n L ARLD051\nALD05 DX NEWS\n\nTHIS WEE'S BULLEIN WS MADETH INFORMATIOLROVED BYE DAIL X, 425 DX NEW, DXNL CONTEST  FROM QT \nAND T COTETCALENDAR AND WAQW WEBSITE. THNKS TO ALL.\nFRO",
+   "sources": [
+    "80m:82:1798768812"
+   ],
+   "also": []
+  },
+  {
    "id": "arlp052-20261223",
    "title": "ARRL Propagation Forecast Bulletin 52 (ARLP052)",
    "from": "W1AW",
