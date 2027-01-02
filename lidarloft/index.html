@@ -3,75 +3,189 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f3f7ff">
+  <meta name="theme-color" content="#ffffff">
   <meta name="referrer" content="no-referrer">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-  <title>LiDARLoft Support</title>
-  <meta name="description" content="Get help with room scans, Furniture Fit, saving designs, exporting files and restoring LiDARLoft Pro. Contact LiDARLoft Support.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>LiDARLoft — 3D Room Scanner &amp; Floor Plans for iPhone</title>
+  <meta name="description" content="Scan a room with your iPhone, check measurements, and try furniture in 3D. Save two rooms free with LiDARLoft. Get the app or find support.">
   <link rel="canonical" href="https://w4ewb.com/lidarloft/">
-  <style>
-    * {box-sizing:border-box}
-    body {margin:0;color:#172033;background:#f3f7ff;font:1.04rem/1.68 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;overflow-wrap:anywhere}
-    header,main,footer {width:min(100% - 2rem,46rem);margin:auto}
-    header,footer,.brand {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem}
-    header,footer {padding:1.25rem .35rem}
-    .brand {font-weight:750;letter-spacing:-.04em;font-size:1.22rem;justify-content:flex-start}
-    svg {width:2.14rem;height:2.14rem;flex-shrink:0}
-    a {color:#174dcf;font-weight:600;text-underline-offset:.17em}
-    a:focus-visible {outline:3px solid #265df5;outline-offset:4px;border-radius:3px}
-    a:hover {color:#0d3187;text-decoration-thickness:2px}
-    header a,footer a {display:inline-flex;align-items:center;min-height:44px;font-size:.92rem}
-    main {background:white;border:1px solid #dfe6f1;border-radius:1.4rem;box-shadow:0 10px 38px #1c46850a;overflow:hidden}
-    .heading {padding:clamp(1.35rem,5vw,2.8rem);background:radial-gradient(#2f59b524 .9px,transparent 1px) 0 0/17px 17px,linear-gradient(116deg,#fafcff,#e9f1ff);border-bottom:1px solid #dfebfa}
-    h1 {margin:0;font-size:clamp(2rem,6vw,3rem);letter-spacing:-.045em;line-height:1.15}
-    article {padding:clamp(1.2rem,5vw,2.8rem);color:#41506a}
-    article > p:first-child {margin:0;font-size:1.1rem;color:#33425c}
-    h2 {margin:1.8rem 0 .5rem;font-size:1.28rem;letter-spacing:-.024em;line-height:1.28;color:#172033}
-    strong {color:#172033;font-weight:650}
-    p {margin:.55rem 0 0}
-    footer {font-size:.89rem;color:#4c607f}
-    .heading p {max-width:35rem;margin-top:.8rem}
-    .contact {display:inline-flex;align-items:center;justify-content:center;gap:.6rem;background:#2055d6;color:white;border-radius:.85rem;padding:.75rem 1rem;min-height:48px;text-decoration:none;max-width:100%;font-size:1rem;margin-top:1.25rem}
-    .contact:hover {background:#133b9f;color:white}
-    .contact svg {width:1.2rem;height:1.2rem}
-    .contact span {min-width:0}
-    .heading .hint {font-size:.95rem;color:#405575}
-    section + section {margin-top:2.3rem}
-    section h2 {margin:0 0 .8rem;font-size:1.44rem}
-    details {border-top:1px solid #dfe6f1}
-    details[open] {padding-bottom:1.3rem}
-    summary {display:flex;align-items:center;justify-content:space-between;gap:1rem;list-style:none;padding:.95rem 0;line-height:1.45;cursor:pointer;font-weight:600;color:#233858}
-    summary::-webkit-details-marker {display:none}
-    summary:after {content:"+";color:#2055d6;font-size:1.45rem;font-weight:400;line-height:1}
-    details[open] summary:after {content:"−"}
-    summary:hover,details[open] summary {color:#1643b2}
-    summary:focus-visible {outline:3px solid #265df5;outline-offset:2px}
-    @media(max-width:400px) {.contact {font-size:.94rem;padding:.8rem .6rem;gap:.4rem} .heading {padding:1.25rem} .brand {font-size:1.12rem}}
-    @media print {body {background:white} main {border:0;box-shadow:none} h2 {break-after:avoid} p {orphans:3;widows:3}}
-  </style>
+  <meta property="og:title" content="LiDARLoft — Scan your room. See what fits.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://w4ewb.com/lidarloft/">
+  <meta property="og:description" content="Measure your space, explore a floor plan and try furniture in 3D on your iPhone. Save two rooms free.">
+  <meta property="og:image" content="https://w4ewb.com/lidarloft/assets/lidarloft.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A 3D view of the LiDARLoft sample lounge with an orange sofa and a teal armchair.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icon.webp" type="image/webp">
+  <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
   <header>
-    <div class="brand">
-      <svg aria-hidden="true" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect width="44" height="44" rx="12" fill="#265df5"/>
-        <path d="M8 15V9h6m16 0h6v6M8 29v6h6m16 0h6v-6" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-        <path d="m11 21 11-8 11 8m-19-2v11h16V19m-11 11v-7h6v7" stroke="white" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
-      </svg>
-      LiDARLoft
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/icon.webp" width="40" height="40" alt="">LiDARLoft</a>
+      <nav aria-label="Main">
+        <a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#support">Support</a>
+      </nav>
+      <a class="download" href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718">Download free <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
     </div>
-    <a href="privacy.html">Privacy policy</a>
   </header>
-  <main>
-    <div class="heading">
-      <h1>LiDARLoft Support</h1>
-      <p>Need help with a scan or have an idea for LiDARLoft? Email us or browse the answers below.</p>
-      <a class="contact" href="mailto:lidarloft.support@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="1.8" fill="none"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="m3 7 9 6 9-6"/></svg><span>lidarloft.support@gmail.com</span></a>
-      <p class="hint">Include your iPhone model, app version and what happened. Crop private details out of screenshots.</p>
+  <main id="main">
+    <section class="hero" aria-labelledby="heading">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <div class="eyebrow"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg> LiDAR room scanner</div>
+          <h1 id="heading">Scan your room.<br><span>See what fits.</span></h1>
+          <p>Turn a quick iPhone scan into a measured floor plan. Try furniture in 3D before you move a thing.</p>
+          <div class="actions">
+            <a class="badge" href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718"><img src="assets/app-store.svg" width="162" height="54" alt="Download LiDARLoft on the App Store"></a>
+            <a class="demo" href="assets/will-it-fit.mp4" aria-label="Watch the 29-second LiDARLoft demo">
+              <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.75" stroke="currentColor" fill="none" stroke-width="1.9"/><path d="M13 10.9a.7.7 0 0 1 1.08-.6l8.1 5.08a.75.75 0 0 1 0 1.24l-8.1 5.08a.7.7 0 0 1-1.08-.6Z" fill="currentColor"/></svg>
+              Watch demo
+            </a>
+          </div>
+          <div class="compat">Live scanning requires an iPhone with LiDAR.</div>
+        </div>
+        <div class="viewer" role="group" aria-label="Explore the sample lounge">
+          <div class="scene">
+            <div class="view" id="doll" role="img" aria-label="3D model of the sample lounge. The room is 5.40 meters wide by 4.20 meters deep with 2.70-meter walls.">
+              <img src="assets/lounge.webp" width="1200" height="1200" class="room" alt="" fetchpriority="high">
+              <svg viewBox="-130 70 1400 1150" aria-hidden="true" class="measures">
+                <path class="ext" d="M25 432H-43M25 794H-43M48 824l-29 64M770 1097l-27 63M790 1090l39 49M1170 779l42 51"/>
+                <path d="M-40 432V794M-54 432h28M-54 794h28 M24 874l722 274M29 861l-10 26M751 1135l-10 26 M821 1128l381-311 M812 1117l18 22M1193 806l18 22"/>
+                <g transform="translate(-40 613)"><rect x="-83" y="-35" width="166" height="70" rx="17"/><text y="12">2.70 m</text></g>
+                <g transform="translate(385 1011)"><rect x="-84" y="-35" width="168" height="70" rx="17"/><text y="12">5.40 m</text></g>
+                <g transform="translate(1011 973)"><rect x="-84" y="-35" width="168" height="70" rx="17"/><text y="12">4.20 m</text></g>
+              </svg>
+            </div>
+            <div class="view" id="plan" hidden><svg class="flat" viewBox="-45 -35 695 580" role="img" aria-label="Measured floor plan of the 5.40 by 4.20 meter sample lounge. The window is on the left and the entrance is at bottom right.">
+    <rect width="540" height="420" fill="#fffcf5" stroke="#253650" stroke-width="15"/>
+    <path d="M0 70V350" stroke="#85c9ff" stroke-width="15"/>
+    <path d="M413 420h90" stroke="#d6a569" stroke-width="15"/>
+    <g transform="translate(186 63)">
+      <rect width="248" height="102" x="-124" y="-51" transform="rotate(0)" rx="3" fill="#e9b8ac"/>
+      <rect x="-24.6" y="-12" width="49.2" height="24" rx="6" fill="white"/>
+      <text y="5">Sofa</text></g>
+    <g transform="translate(194 206)">
+      <rect width="126" height="63" x="-63" y="-31.5" transform="rotate(0)" rx="3" fill="#c3b4b0"/>
+      <rect x="-59.800000000000004" y="-12" width="119.60000000000001" height="24" rx="6" fill="white"/>
+      <text y="5">Coffee table</text></g>
+    <g transform="translate(440 48)">
+      <rect width="168" height="76" x="-84" y="-38" transform="rotate(0)" rx="3" fill="#d8bfb2"/>
+      <rect x="-51" y="-12" width="102" height="24" rx="6" fill="white"/>
+      <text y="5">Radio desk</text></g>
+    <g transform="translate(455 132)">
+      <rect width="52" height="56.00000000000001" x="-26" y="-28.000000000000004" transform="rotate(-20.626480624709636)" rx="3" fill="#aebaba"/>
+      <rect x="-51" y="-12" width="102" height="24" rx="6" fill="white"/>
+      <text y="5">Desk chair</text></g>
+    <g transform="translate(344 284)">
+      <rect width="85" height="83" x="-42.5" y="-41.5" transform="rotate(-65.31718864491384)" rx="3" fill="#a0bec0"/>
+      <rect x="-42.2" y="-12" width="84.4" height="24" rx="6" fill="white"/>
+      <text y="5">Armchair</text></g>
+    <g class="plan-dims">
+      <path d="M0 445v34m540-34v34M0 462h540m22-462h33m-33 420h33M578 0v420"/>
+      <rect x="222" y="442" width="96" height="40" rx="9"/><text x="270" y="469">5.40 m</text>
+      <rect x="530" y="190" width="96" height="40" rx="9"/><text x="578" y="217">4.20 m</text>
+    </g></svg></div>
+            <div class="view" id="walk" hidden>
+              <div class="tour">
+                <img loading="lazy" src="assets/sofa.jpg" alt="The orange sofa and coffee table seen from the room entrance.">
+                <img loading="lazy" src="assets/window.jpg" alt="The same lounge from closer to the window, with a navy recliner added.">
+              </div>
+            </div>
+          </div>
+          <div class="choices" role="group" aria-label="Sample room views" hidden>
+            <button type="button" aria-controls="doll" aria-pressed="true"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg> 3D view</button>
+            <button type="button" aria-controls="plan" aria-pressed="false"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="7" height="9" x="3" y="3" rx="1"/><rect width="7" height="5" x="14" y="3" rx="1"/><rect width="7" height="9" x="14" y="12" rx="1"/><rect width="7" height="5" x="3" y="16" rx="1"/></svg> Floor plan</button>
+            <button type="button" aria-controls="walk" aria-pressed="false"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0"/><path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0"/><path d="M16 17h4"/><path d="M4 13h4"/></svg> Walkthrough</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="benefits">
+      <ul class="wrap">
+        <li><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></svg> Save two rooms free</li>
+        <li><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg> On-device processing</li>
+        <li><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M17.925 20.056a6 6 0 0 0-11.851.001"/><circle cx="12" cy="11" r="4"/><circle cx="12" cy="12" r="10"/></svg> No account required</li>
+        <li><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76"/><path d="m16 9-5.5 5.5L8 12"/></svg> No subscription</li>
+      </ul>
     </div>
-    <article>
-      <section>
-        <h2>Getting started</h2>
+    <section id="how" class="wrap block how" aria-labelledby="how-title">
+      <div class="phone-bg">
+        <div class="phone">
+          <img id="step-1" src="assets/01-Main.webp" width="1320" height="2868" loading="lazy" alt="LiDARLoft shows the measured studio lounge in Architectural view.">
+          <img id="step-2" src="assets/02-Floor-plan.webp" width="1320" height="2868" loading="lazy" alt="The floor plan shows where the armchair sits relative to the sofa, coffee table and door." hidden>
+          <img id="step-3" src="assets/04-Interior-portrait.webp" width="1320" height="2868" loading="lazy" alt="The Walkthrough view from the entrance, looking past the chair toward the sofa." hidden>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow">How it works</div>
+        <h2 id="how-title">From a scan to <br>a floor plan.</h2>
+        <div class="steps">
+          <details open>
+            <summary aria-controls="step-1"><span>01</span>Scan the room</summary>
+            <p>Point your iPhone at the walls, windows and furniture. Follow the prompts, then check the scan report for angles you missed.</p>
+          </details>
+          <details>
+            <summary aria-controls="step-2"><span>02</span>Check the space</summary>
+            <p>At the furniture store, open your saved floor plan to check the gap beside the sofa. Measure in feet or meters and save a picture to share.</p>
+          </details>
+          <details>
+            <summary aria-controls="step-3"><span>03</span>Walk through your layout</summary>
+            <p>Step into the 3D room at eye level. With Pro, move a chair in Studio and see how much space you have to walk past it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section id="pricing" class="pricing block" aria-labelledby="price-title">
+      <div class="wrap">
+        <div class="eyebrow">Pricing</div>
+        <h2 id="price-title">Start with two free rooms.</h2>
+        <div class="plans">
+          <article>
+            <h3>LiDARLoft</h3>
+            <div class="amount">Free</div>
+            <ul>
+              <li>Save two rooms at a time. Replace them anytime.</li>
+              <li>Measure in 3D and view floor plans.</li>
+              <li>Explore in Walkthrough and save PNG images.</li>
+              <li>Try Studio in the included sample lounge.</li>
+            </ul>
+            <a class="badge" href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718"><img src="assets/app-store.svg" width="162" height="54" alt="Download LiDARLoft on the App Store"></a>
+          </article>
+          <article class="pro">
+            <h3>LiDARLoft Pro</h3>
+            <div class="amount">$34.99 <small>one-time purchase</small></div>
+            <ul>
+              <li>Save as many rooms as your iPhone can hold.</li>
+              <li>Arrange furniture and save designs in Studio.</li>
+              <li>Connect rooms and compare layouts.</li>
+              <li>Export 3D models and print files in GLB, STL and 3MF.</li>
+            </ul>
+            <a class="deal" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6853120718&amp;code=LOFT500">Redeem the $19.99 launch offer <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <p>First 500 eligible U.S. redemptions. If you’ve never made an in-app purchase in LiDARLoft, redeem <b>LOFT500</b> before buying Pro. Confirm only if Apple shows $19.99.</p>
+          </article>
+        </div>
+        <p class="device-note">Requires iOS 17 or later. Live room scans require a compatible iPhone with rear LiDAR. You can explore the sample room without camera access.</p>
+      </div>
+    </section>
+    <section id="support" class="wrap block support" aria-labelledby="help-title">
+      <div class="help">
+        <div class="eyebrow">LiDARLoft support</div>
+        <h2 id="help-title">How can we help?</h2>
+        <p>Send us a question, report an issue or suggest a feature.</p>
+        <a class="mail" href="mailto:lidarloft.support@gmail.com"><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg> lidarloft.support@gmail.com</a>
+        <p>Include your iPhone model, app version and what happened. Crop private details out of screenshots.</p>
+        <a class="privacy" href="privacy.html">Privacy policy <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      </div>
+      <div class="faq">
+        <p class="version">Check your installed version. Some answers describe features in 1.1, including Furniture Fit and Studio Preview.</p>
+        <section>
+        <h3>Getting started</h3>
         <details>
           <summary>How do I get started?</summary>
           <p>Open the folder and choose <strong>Studio lounge</strong> to explore the controls without using your camera.</p>
@@ -87,7 +201,7 @@
         </details>
       </section>
       <section>
-        <h2>Room scans and furniture</h2>
+        <h3>Room scans and furniture</h3>
         <details>
           <summary>How do I get a cleaner scan?</summary>
           <p>Check camera permission in iPhone Settings. Choose <strong>Scan room</strong> and the <strong>Photo</strong> option, then move slowly past the floor edges, corners and openings. Revisit furniture from several angles.</p>
@@ -122,7 +236,7 @@
         </details>
       </section>
       <section>
-        <h2>Saving and exporting</h2>
+        <h3>Saving and exporting</h3>
         <details>
           <summary>What happens when both room slots are full?</summary>
           <p>Tap <strong>Scan room</strong> to manage your saved rooms, unlock Pro or cancel. You can still open and measure all your rooms, even if an older library has more than two. To free a slot, use the trash icon beside a room and confirm deletion only if you no longer need the scan. You can scan again for free once you have fewer than two rooms saved.</p>
@@ -133,7 +247,7 @@
         </details>
       </section>
       <section>
-        <h2>Purchases and Pro</h2>
+        <h3>Purchases and Pro</h3>
         <details>
           <summary>What’s free?</summary>
           <p>Save up to two rooms at a time. The sample lounge doesn’t count. You can measure, explore floor plans, use Walkthrough, save PNG images and try Studio Preview on your own rooms.</p>
@@ -152,11 +266,22 @@
         </details>
       </section>
       <section>
-        <h2>Feedback and feature requests</h2>
+        <h3>Feedback and feature requests</h3>
         <p>In version 1.1, tap the LiDARLoft logo and choose <strong>Send feedback</strong> to request a feature or report a problem. With Apple Mail set up, you can add up to three screenshots. With other mail apps, attach them in your email draft.</p>
       </section>
-    </article>
+      </div>
+    </section>
   </main>
-  <footer><a href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718">LiDARLoft on the App Store</a><a href="privacy.html">Privacy policy</a></footer>
+  <footer>
+    <div class="wrap foot"><a class="brand" href="#top"><img src="assets/icon.webp" width="40" height="40" alt="">LiDARLoft</a><a href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718">App Store <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="#support">Support</a><a href="privacy.html">Privacy policy</a></div>
+  </footer>
+  <dialog aria-label="Will it fit? LiDARLoft video demo">
+    <button type="button" class="close" aria-label="Close video" autofocus><svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+    <video controls playsinline preload="none" aria-label="Will it fit? A 29-second demo of the sample lounge with Pro design tools." width="720" height="1280">
+      <source src="assets/will-it-fit.mp4" type="video/mp4">
+      <track kind="captions" src="assets/captions.vtt" srclang="en" label="English" default>
+    </video>
+    <p>Sample room with Pro features. Furniture controls shown are from version 1.1.</p>
+  </dialog>
 </body>
 </html>
