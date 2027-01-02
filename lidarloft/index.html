@@ -7,20 +7,20 @@
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>LiDARLoft — 3D Room Scanner &amp; Floor Plans for iPhone</title>
-  <meta name="description" content="Scan a room with your iPhone, check measurements, and try furniture in 3D. Save two rooms free with LiDARLoft. Get the app or find support.">
+  <meta name="description" content="Scan rooms in 3D with your iPhone. Save two rooms free, or get LiDARLoft Pro for $19.99 instead of $34.99 with LOFT500. First 500 eligible U.S. redemptions.">
   <link rel="canonical" href="https://w4ewb.com/lidarloft/">
-  <meta property="og:title" content="LiDARLoft — Scan your room. See what fits.">
+  <meta property="og:title" content="LiDARLoft Pro for $19.99 — Save $15 at launch">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://w4ewb.com/lidarloft/">
-  <meta property="og:description" content="Measure your space, explore a floor plan and try furniture in 3D on your iPhone. Save two rooms free.">
-  <meta property="og:image" content="https://w4ewb.com/lidarloft/assets/lidarloft.jpg">
+  <meta property="og:description" content="Scan rooms and try furniture in 3D on iPhone. Save two rooms free or unlock Pro with one payment. Code LOFT500 is limited to the first 500 eligible U.S. redemptions.">
+  <meta property="og:image" content="https://w4ewb.com/lidarloft/assets/lidarloft.jpg?v=loft500">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="A 3D view of the LiDARLoft sample lounge with an orange sofa and a teal armchair.">
+  <meta property="og:image:alt" content="A measured 3D lounge. Get LiDARLoft Pro for $19.99 with LOFT500, limited to 500 eligible U.S. redemptions.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/icon.webp" type="image/webp">
   <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=loft500">
   <script src="site.js" defer></script>
 </head>
 <body id="top">
@@ -48,6 +48,11 @@
               Watch demo
             </a>
           </div>
+          <a class="launch" href="#offer">
+            <span class="launch-copy"><strong>Pro for <b>$19.99</b></strong><span>U.S. launch offer · Pay once</span></span>
+            <span class="savings">Save $15</span>
+            <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
           <div class="compat">Live scanning requires an iPhone with LiDAR.</div>
         </div>
         <div class="viewer" role="group" aria-label="Explore the sample lounge">
@@ -144,7 +149,7 @@
     <section id="pricing" class="pricing block" aria-labelledby="price-title">
       <div class="wrap">
         <div class="eyebrow">Pricing</div>
-        <h2 id="price-title">Start with two free rooms.</h2>
+        <h2 id="price-title">Start free or save $15 on Pro.</h2>
         <div class="plans">
           <article>
             <h3>LiDARLoft</h3>
@@ -157,17 +162,18 @@
             </ul>
             <a class="badge" href="https://apps.apple.com/us/app/lidarloft-room-object-scan/id6853120718"><img src="assets/app-store.svg" width="162" height="54" alt="Download LiDARLoft on the App Store"></a>
           </article>
-          <article class="pro">
-            <h3>LiDARLoft Pro</h3>
-            <div class="amount">$34.99 <small>one-time purchase</small></div>
+          <article class="pro" id="offer" tabindex="-1" aria-labelledby="pro-title">
+            <div class="pro-heading"><h3 id="pro-title">LiDARLoft Pro</h3><span class="savings">Save $15</span></div>
+            <div class="amount">$19.99 <small><span>Regularly <s>$34.99</s></span>One-time purchase</small></div>
             <ul>
               <li>Save as many rooms as your iPhone can hold.</li>
               <li>Arrange furniture and save designs in Studio.</li>
               <li>Connect rooms and compare layouts.</li>
               <li>Export 3D models and print files in GLB, STL and 3MF.</li>
             </ul>
-            <a class="deal" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6853120718&amp;code=LOFT500">Redeem the $19.99 launch offer <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
-            <p>First 500 eligible U.S. redemptions. If you’ve never made an in-app purchase in LiDARLoft, redeem <b>LOFT500</b> before buying Pro. Confirm only if Apple shows $19.99.</p>
+            <p id="terms">Limited to the first 500 U.S. redemptions by people who haven’t made an in-app purchase in LiDARLoft.</p>
+            <a class="deal" href="https://apps.apple.com/redeem?ctx=offercodes&amp;id=6853120718&amp;code=LOFT500" aria-describedby="terms redeem-note">Get Pro for $19.99 <svg class="i" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+            <p id="redeem-note">This link enters <b>LOFT500</b> for you. Redeem it before buying Pro. Confirm only if Apple shows <b>$19.99</b>.</p>
           </article>
         </div>
         <p class="device-note">Requires iOS 17 or later. Live room scans require a compatible iPhone with rear LiDAR. You can explore the sample room without camera access.</p>
